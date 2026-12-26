@@ -80,7 +80,7 @@ The local demo uses an in-memory H2 database, so records are reset after restart
 
 ![Create user](<Screenshot 2026-12-26 203942.png>)
 
-### 3. Retrieve a bug with its assigned user
+### 3. Assign a bug to a user
 
 ![Bug with assigned user](<Screenshot 2026-12-26 204235.png>)
 
